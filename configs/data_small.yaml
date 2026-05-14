@@ -1,0 +1,7 @@
+path: /root/autodl-tmp/project/ultralytics/TT100K_45CLASSES
+train: images/train
+val: images/val_small
+test: images/test
+nc: 45
+#样本缺少 p12
+names: ['pn', 'pne', 'i5', 'p11', 'pl40', 'pl50', 'pl80', 'p26', 'pl60', 'i4', 'pl100', 'pl30', 'pl5', 'il60', 'i2', 'i2r', 'p5', 'w57', 'p13', 'p10', 'ip', 'i4l', 'pl120', 'il80', 'p23', 'w59', 'pr40', 'p12', 'ph4.5', 'w55', 'p3', 'pl20', 'pg', 'pm20', 'pl70', 'pm55', 'p27', 'il100', 'w13', 'p19', 'w32', 'ph4', 'ph5', 'p6', 'pm30']

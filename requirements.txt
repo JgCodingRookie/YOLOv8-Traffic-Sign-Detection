@@ -1,0 +1,23 @@
+# 核心深度学习框架 (AutoDL 预装版本)
+torch==2.1.2+cu121
+torchvision==0.16.2+cu121
+
+# 目标检测基石
+ultralytics==8.4.30
+ultralytics-thop>=2.0.0
+
+# 论文核心：异源气象降噪验证与数据增强
+albumentations==2.0.8
+albucore==0.0.24
+opencv-python>=4.8.0
+
+# 数据处理与论文图表绘制
+pandas>=2.0.0
+numpy>=1.23.0
+matplotlib>=3.8.0
+scipy>=1.10.0
+
+# 其他必要辅助库
+pyyaml>=6.0.0
+tqdm>=4.64.0
+pillow>=10.0.0

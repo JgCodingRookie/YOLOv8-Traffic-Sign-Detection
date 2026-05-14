@@ -1,0 +1,14 @@
+# 根目录配置
+path: /root/autodl-tmp/project/ultralytics/TT100K_45CLASSES
+
+# 训练集路径 (微调时需包含增强数据)
+train: images/train 
+
+# 验证集路径 (必须指向最新生成的温和气象测试集)
+val: images/val_weather 
+
+# 类别数量
+nc: 45
+
+# TT100K 45类标准列表 (已强行与训练集 data.yaml 绝对对齐)
+names: ['pn', 'pne', 'i5', 'p11', 'pl40', 'pl50', 'pl80', 'p26', 'pl60', 'i4', 'pl100', 'pl30', 'pl5', 'il60', 'i2', 'i2r', 'p5', 'w57', 'p13', 'p10', 'ip', 'i4l', 'pl120', 'il80', 'p23', 'w59', 'pr40', 'p12', 'ph4.5', 'w55', 'p3', 'pl20', 'pg', 'pm20', 'pl70', 'pm55', 'p27', 'il100', 'w13', 'p19', 'w32', 'ph4', 'ph5', 'p6', 'pm30']
